@@ -1,0 +1,34 @@
+# FastAPI RAG Service Dependencies
+
+# FastAPI
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Pydantic
+pydantic==2.12.5
+pydantic-settings==2.12.0
+
+# LangChain
+langchain==1.2.0
+langchain-core==1.2.6
+langchain-milvus==0.2.2
+langchain-text-splitters==1.1.0
+
+# Vector Database
+milvus==2.5.4
+pymilvus==2.5.4
+
+# PDF Processing
+PyMuPDF==1.26.5
+
+# Tokenizer & Embeddings
+transformers==4.50.0
+torch==2.6.0  # Required by transformers
+
+# HTTP & Utilities
+requests==2.32.5
+numpy==2.4.0
+
+# Optional: Environment variables
+python-dotenv==1.2.1
